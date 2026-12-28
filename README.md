@@ -2,7 +2,7 @@
 
 I’m a B.Tech Computer Science student at GIET Engineering College, graduating in 2028. I build apps that work offline and support the way I study and communicate in English and Telugu. I’m currently practising Java and problem solving.
 
-[View my portfolio](https://ganesh-yadav.earlychutney512.chatgpt.site/) · [Connect on LinkedIn](https://www.linkedin.com/in/ganesh-yadav-2993613a1/) · [Try AI Prompt Assistant](https://prompt-assistant-csp-7vx4.earlychutney512.chatgpt.site/) · [Explore my cloud projects](https://github.com/3110ganeshyadav/codealpha_tasks)
+[View my portfolio](https://ganesh-portfolio-v2.earlychutney512.chatgpt.site/) · [Connect on LinkedIn](https://www.linkedin.com/in/ganesh-yadav-2993613a1/) · [Try AI Prompt Assistant](https://prompt-assistant-csp-7vx4.earlychutney512.chatgpt.site/) · [Explore my cloud projects](https://github.com/3110ganeshyadav/codealpha_tasks)
 
 ## Two projects to try
 
